@@ -1,0 +1,9 @@
+{
+  "source": "OpenCorpora dictionary distributed as pymorphy3-dicts-ru",
+  "pymorphy3": "2.0.6",
+  "pymorphy3_dicts_ru": "2.4.417150.4580142",
+  "dictionary_path": "pymorphy3_dicts_ru/data",
+  "entries": 3060103,
+  "sha256": "5196135028b8086de057dc09890b9fa7fe5db65c666f294474619efb42cd57ac",
+  "format": "LR4LEM1"
+}

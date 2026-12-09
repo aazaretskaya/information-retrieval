@@ -1,0 +1,17 @@
+db:
+  host: "localhost"
+  port: 27017
+  name: "lab2_search_db"
+
+logic:
+  delay: 1.0               # Базовая задержка между запросами (в секундах)
+  user_agent: "StudentCrawler/1.0 (educational crawler; MAI)"
+  source_name: "Wikipedia" # Метка источника документов в БД
+  max_urls: 50             # Лимит скачивания за один тестовый прогон
+  recrawl_interval: 86400  # Интервал переобкачки (24 часа в секундах)
+  request_timeout: 10      # Таймаут HTTP-запроса (сек)
+
+seeds:
+  - "https://ru.wikipedia.org/wiki/Информационный_поиск"
+  - "https://ru.wikipedia.org/wiki/Машинное_обучение"
+  - "https://ru.wikipedia.org/wiki/Обработка_естественного_языка"

@@ -1,0 +1,92 @@
+# macOS и редакторы
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Папка pattern и шаблоны отчётов
+pattern/
+**/pattern/
+**/report_pattern/
+report/
+
+# Отчёты
+**/REPORT.md
+**/REPORT.pdf
+**/REPORT.docx
+**/report.pdf
+**/report.tex
+**/report.docx
+**/Отчёт*
+**/Отчет*
+
+# Общие требования
+**/Общие требования*
+**/Общие_требования*
+**/общие требования*
+**/общие_требования*
+
+# Презентации и материалы лекций
+**/lesson-*.pdf
+**/Лекция*.pdf
+**/лекция*.pdf
+**/*.ppt
+**/*.pptx
+
+# Виртуальные окружения и кэш Python
+**/venv/
+**/.venv/
+**/env/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.matplotlib_cache/
+
+# Результаты запусков и построенные индексы
+**/results/
+**/output/
+**/build/
+**/dist/
+**/tmp/
+**/test-results.txt
+**/*.log
+**/*.bin
+**/*.off
+
+# Большие корпуса, дампы и архивы исходных данных
+**/corpus.jsonl
+**/corpus.jsonl.gz
+**/corpus.tsv
+**/*.bz2
+**/*.xml.bz2
+**/*.csv.bz2
+
+# Скомпилированные C/C++ файлы
+**/*.o
+**/*.obj
+**/*.a
+**/*.so
+**/*.dylib
+**/*.dSYM/
+**/lr[0-9]*
+**/test_lr[0-9]*
+/DZ_4/lab3
+/DZ_4/test_lab3
+
+# Архивы готовых проектов
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.tgz
+
+# Покрытие и служебные файлы тестов
+**/.coverage
+**/coverage/
+**/htmlcov/
+**/*.gcda
+**/*.gcno
+**/*.gcov

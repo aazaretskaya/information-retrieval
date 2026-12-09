@@ -1,0 +1,3 @@
+common AND rare
+common AND middle
+common AND rare AND middle

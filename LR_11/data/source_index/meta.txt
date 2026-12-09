@@ -1,0 +1,5 @@
+ndocs 7
+nterms 13
+postings 19
+stem 1
+algo spimi

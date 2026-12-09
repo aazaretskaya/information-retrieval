@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "units": {
+    "document_count": "documents",
+    "size": "bytes",
+    "word_count": "words",
+    "character_count": "characters"
+  },
+  "corpus_file_size_bytes": 4706742959,
+  "documents_total_count": 2229498,
+  "text_characters_total_count": 7155083302,
+  "text_bytes_total": 12347686297,
+  "text_words_total_count": 996115794,
+  "source_files_size_bytes_total": 6360716561,
+  "average_source_bytes_per_document_total": 2852.9815057021806,
+  "average_extracted_text_words_total": 446.7892745362409,
+  "average_extracted_text_size_bytes_total": 5538.325801144473,
+  "sources": {
+    "ruwiki": {
+      "document_count": 1430011,
+      "source_file_size_bytes": 6014685261,
+      "serialized_records_size_bytes": 11183205580,
+      "extracted_text_size_bytes": 10416850570,
+      "extracted_text_word_count": 851703722,
+      "extracted_text_character_count": 6088191768,
+      "average_source_bytes_per_document": 4206.04125492741,
+      "average_extracted_text_words": 595.5924269114014,
+      "average_extracted_text_size_bytes": 7284.454853843782,
+      "average_extracted_text_characters": 4257.444011269843
+    },
+    "lenta": {
+      "document_count": 799487,
+      "source_file_size_bytes": 346031300,
+      "serialized_records_size_bytes": 2222729102,
+      "extracted_text_size_bytes": 1930835727,
+      "extracted_text_word_count": 144412072,
+      "extracted_text_character_count": 1066891534,
+      "average_source_bytes_per_document": 432.8166686887967,
+      "average_extracted_text_words": 180.63091957717887,
+      "average_extracted_text_size_bytes": 2415.0933373525772,
+      "average_extracted_text_characters": 1334.4701464814311
+    }
+  }
+}
